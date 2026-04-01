@@ -1,0 +1,16 @@
+Syntax I forgot:
+
+Int not Integer
+File(filepath) to create a file object
+XmlMapper() for Jackson
+readValue<List<Book>>(file) to deserialize
+writeValue(file, data) to serialize
+toMutableList() to convert a list
+
+Concepts I wasn't sure about:
+
+@Component marks a class for Spring to manage
+Dependency injection — Spring passes objects automatically
+HTTP annotations belong in controller, not service
+find { } to search a list
+Return statement must be last
